@@ -27,9 +27,6 @@ public class Product {
     private String category;
     private String imageUrl;
     private Boolean active = true;
-    @CreationTimestamp
-    private LocalDateTime createdAt;
-    @UpdateTimestamp
-    private LocalDateTime updatedAt;
+
 
 }
