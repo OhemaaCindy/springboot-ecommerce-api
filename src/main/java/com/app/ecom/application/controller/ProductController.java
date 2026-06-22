@@ -3,6 +3,7 @@ package com.app.ecom.application.controller;
 import com.app.ecom.application.dto.ProductRequest;
 import com.app.ecom.application.dto.ProductResponse;
 import com.app.ecom.application.service.ProductService;
+import jakarta.transaction.Transactional;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
@@ -13,7 +14,7 @@ import java.util.List;
 @RestController
 @RequiredArgsConstructor
 @RequestMapping("/api/products")
-
+@Transactional
 
 public class ProductController {
     private final ProductService productService;
